@@ -4,6 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My first Webspage</title>
+  <style>
+    .layout{
+         width: 100%;
+         max-width: 900px;
+         margin: 20px auto;
+         border-collapse: separate;
+         border-spacing: 0;
+         border: 1px solid #e5e7eb;          
+         border-radius: 10px;                  
+         overflow: hidden;                    
+        font-size: 14px;
+    }
+
+    .layout td{
+        vertical-align: top;
+        padding: 10px;
+    }
+
+    .sidebar{
+        width: 100px;
+        background-color: black;
+        color: white;
+    }
+    .sidebar h4{
+        margin: 0 0 7 px 0; font-size: 14px;
+    }
+    .menu a{
+      display: block;
+      padding: 3px 10px;
+      text-decoration: none;
+      color: #e2e8f0;
+      border-radius: 8px;
+      margin: 4px 0;
+    }
+    .menu a:hover { background: #1e293b; color: white; }
+
+    .content h4 { margin: 0 0 8px 0; font-size: 20px; }
+    .muted { color:#475569; }
+  </style>
 </head>
 <body>
   <h1>SIMA TITLE</h1>
@@ -64,6 +103,26 @@
         <td>14:00</td>
     </tr>
   </table>
+
+  <h3>Two-column layout</h3>
+  <table class="layout">
+  <tr>
+    <td class="sidebar">
+      <h4>Menu</h4>
+      <nav class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contacts</a>
+      </nav>
+    </td>
+
+    <td class="content">
+      <h4>Main content</h4>
+      <p class="muted">This area is for the main information. You can place text, images, or anything here. The table is used
+      for layout only to demonstrate the historical approach.</p>
+    </td>
+  </tr>
+</table>
 
   <h3>Mood today</h3>
   <p>Today my mood is as good as these smiley faces 🌸☺️🍰</p>
